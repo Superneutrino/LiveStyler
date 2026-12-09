@@ -26,10 +26,18 @@ Made for theming YayHooray, but it works on any site.
 
 Open or close the panel with the toolbar button or **Alt+Shift+S**.
 
-## Get the files
+## Install in Firefox (permanent, recommended)
+Needs Firefox 140 or newer. This version is signed by Mozilla, so it stays installed.
+1. Download **[live-styler.xpi](https://github.com/Superneutrino/LiveStyler/raw/main/live-styler.xpi)**.
+2. Drag the downloaded file into a Firefox window (or open `about:addons`, click the ⚙
+   gear → **Install Add-on From File…** and choose it).
+3. Click **Add** when Firefox asks. Then pin the button: puzzle piece in the toolbar →
+   gear next to Live Styler → **Pin to Toolbar**.
+
+## Get the files (for changing the code)
 On GitHub, click **Code → Download ZIP** and unzip it somewhere you'll keep it.
 
-## Install in Firefox (to try it)
+## Install in Firefox from the files (temporary, for testing changes)
 Needs Firefox 140 or newer.
 1. Open `about:debugging#/runtime/this-firefox` in the address bar.
 2. Click **Load Temporary Add-on…** and choose `manifest.json` in this folder.
@@ -38,10 +46,10 @@ Needs Firefox 140 or newer.
 4. If the panel doesn't open on a page: open `about:addons` → Live Styler → **Permissions**
    and turn on access to all websites.
 
-A temporary add-on is removed when Firefox restarts (your saved styles stay). To keep it
-installed for good, it has to be signed by Mozilla. That's free and can stay private:
-zip this folder's contents, upload it at <https://addons.mozilla.org/developers/> as
-**"On your own"**, and install the signed file you get back.
+A temporary add-on is removed when Firefox restarts (your saved styles stay). After
+changing the code, a new signed version is made by raising `version` in `manifest.json`,
+zipping the files (at the top level of the zip), and uploading it at
+<https://addons.mozilla.org/developers/> under Live Styler → **Upload a New Version**.
 
 ## Install in Chrome or Edge
 1. Open `chrome://extensions` (or `edge://extensions`), turn on **Developer mode**.
